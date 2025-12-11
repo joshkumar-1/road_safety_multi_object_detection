@@ -1,0 +1,5 @@
+# Example datasets.yaml for YOLOv8 training
+train: ../data/images/train
+val: ../data/images/val
+nc: 2
+names: ['car','person']
